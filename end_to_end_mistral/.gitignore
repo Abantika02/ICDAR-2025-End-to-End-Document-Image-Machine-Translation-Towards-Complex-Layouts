@@ -1,0 +1,14 @@
+.env.save
+.env.save.bak
+preds/
+logs/
+scores/
+job_mistral_multikey.sh
+job_mistral_multikey_v2.sh
+job_mistral_multikey_v3.sh
+job_mistral_end2end.sh
+mistral_multikey.py
+mistral_multikey_v2.py
+mistral_multikey_v3.py
+mistral_end_to_end_image2zh.py
+

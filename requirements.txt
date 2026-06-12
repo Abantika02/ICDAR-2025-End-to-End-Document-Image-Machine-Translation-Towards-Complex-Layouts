@@ -1,0 +1,25 @@
+torch
+torchvision
+transformers == 4.46.3
+huggingface_hub
+datasets
+scikit-learn
+numpy
+tqdm
+accelerate
+sentencepiece
+sacrebleu
+matplotlib
+sacremoses
+nltk
+jieba
+python-dotenv
+mistralai
+ijson
+Pillow
+sacrebleu
+tokenizers == 0.20.3
+einops
+addict
+easydict
+

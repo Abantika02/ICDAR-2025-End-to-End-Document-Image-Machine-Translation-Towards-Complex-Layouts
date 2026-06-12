@@ -1,0 +1,5 @@
+category,system,parameters,setup,stages,english_reorder_bleu,translation_bleu,ci_level,ci_lower,ci_upper
+modular,LM3-T5-V2,186M,"Fine-tuned, 100 epochs",2,0.8092,0.3627,95%,0.3519,0.3731
+modular,Gemma-3,12.2B,13-shot prompting,2,0.7178,0.3225,95%,0.3113,0.3334
+hybrid,"Pixtral fine-tuned, 100 epochs -> MarianMT",12.8B,Fine-tuned OCR/reading-order + MarianMT,2,0.6336,0.3037,95%,0.2903,0.3173
+hybrid,DeepSeek-OCR-2 prompted -> MarianMT,3.1B,Prompted OCR/reading-order + MarianMT,2,0.6429,0.3023,95%,0.2890,0.3152

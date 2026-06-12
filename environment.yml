@@ -1,0 +1,23 @@
+name: ocr_env
+channels:
+  - conda-forge
+prefix: /home/woody/iwi5/iwi5294h/software/private/conda/envs/ocr_env
+dependencies:
+  - python=3.12          # pick whichever Python version you need
+  - pip                  # ensure pip is available in the Conda env
+  - pip:
+    - torch
+    - torchvision
+    - transformers
+    - huggingface_hub
+    - datasets
+    - scikit-learn
+    - numpy
+    - tqdm
+    - accelerate
+    - sentencepiece
+    - sacrebleu
+    - matplotlib
+    - sacremoses
+    - nltk
+    - jieba

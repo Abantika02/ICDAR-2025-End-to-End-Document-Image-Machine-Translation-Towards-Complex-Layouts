@@ -1,0 +1,94 @@
+# ======================
+# OS / IDE
+# ======================
+.DS_Store
+.vscode/
+.idea/
+
+# ======================
+# Python cache
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.eggs/
+*.manifest
+*.spec
+
+# ======================
+# Virtual environments
+# ======================
+.venv/
+venv/
+env/
+ENV/
+
+# ======================
+# Logs
+# ======================
+*.log
+*.err
+*.out
+logs/
+*/logs/
+
+# ======================
+# Model checkpoints & large artifacts
+# (use Git LFS if you want to keep them)
+# ======================
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+
+# HuggingFace Trainer outputs
+trainer_state.json
+training_args.bin
+optimizer.pt
+scheduler.pt
+scaler.pt
+rng_state.pth
+
+# ======================
+# Data / Outputs
+# ======================
+Output/
+*/Output/
+preds/
+*/preds/
+Test_Set/
+Validation_Set/
+*.tmp
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.zip
+*.tar
+*.7z
+*.npz
+*.npy
+
+# Keep curated public result summaries
+!results/
+!results/*.csv
+!results/*.png
+!results/*.svg
+
+# ======================
+# Local secrets
+# ======================
+.env
+.env.*
+*.env
+
+# ======================
+# Job scripts (optional)
+# ======================
+# Uncomment below if you want to ignore job scripts
+# *.sh
